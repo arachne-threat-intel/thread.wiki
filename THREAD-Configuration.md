@@ -2,7 +2,7 @@ From the original TRAM repo, please see [here](https://github.com/mitre-attack/t
 
 You may also view our [config.yml](https://github.com/Chockity-Pok/tram/blob/main/conf/config.yml) file for in-line comments too.
 
-Additional config (from the original TRAM repo) is:
+Additional config (in addition to the config from the original TRAM repo) is:
 
 - `js-libraries`
   - Takes either `js-online-src`: fetches JS libraries online 
