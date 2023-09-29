@@ -16,3 +16,6 @@ Additional config (in addition to the config from the original TRAM repo) is:
 - `queue_limit`
   - The maximum number of reports allowed in the queue
   - For no limit, remove the field or set value x < 1
+- `sentence_limit`
+  - The maximum number of report-sentences to be analysed
+  - For no limit, remove the field or set value x < 1
